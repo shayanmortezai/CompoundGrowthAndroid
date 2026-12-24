@@ -1,1 +1,19 @@
-# CompoundGrowthAndroid
+# Compound Growth — Android
+
+این پروژه نسخه اندرویدیِ برنامه پایتون ارسالی است. رابط کاربری با Kotlin و Jetpack Compose پیاده‌سازی شده و به Python یا اینترنت نیاز ندارد.
+
+## امکانات
+- مبلغ اولیه، درصد تغییر در هر مرحله و تعداد تکرارها
+- محاسبه رشد مرکب با همان منطق فایل اصلی
+- نمایش مبلغ نهایی، سود کل و درصد رشد کل
+- نمودار رشد و جدول جزئیات هر مرحله
+- اعتبارسنجی ورودی‌ها و بازنشانی مقادیر
+
+## ساخت APK
+1. Android Studio را نصب کنید.
+2. پوشه `CompoundGrowthAndroid` را در Android Studio باز کنید.
+3. در صورت درخواست، اجازه دهید Gradle Sync انجام شود.
+4. از منوی **Build > Build Bundle(s) / APK(s) > Build APK(s)** خروجی بگیرید.
+5. فایل APK معمولاً در مسیر `app/build/outputs/apk/debug/app-debug.apk` ساخته می‌شود.
+
+حداقل نسخه اندروید: Android 6.0 (API 23).
